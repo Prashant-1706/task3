@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Chess Championship Registration</h1>
+        <form>
+            <div>
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div>
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div>
+                <label>Category</label>
+                <select required>
+                    <option value="">Select Category</option>
+                    <option>Under 14</option>
+                    <option>Under 18</option>
+                    <option>Open</option>
+                    <option>Professional</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Chess Preferences</label>
+                <div class="checkboxes">
+                    <label><input type="checkbox"> Need Chessboard</label>
+                    <label><input type="checkbox"> Need Clock</label>
+                    <label><input type="checkbox"> Bring Your Own Set</label>
+                </div>
+            </div>
+
+            <div>
+                <label>Additional Notes</label>
+                <textarea rows="4" placeholder="Anything you want us to know..."></textarea>
+            </div>
+
+            <button type="submit">Register Now</button>
+        </form>
+    </div>
+
+</body>
+</html>
